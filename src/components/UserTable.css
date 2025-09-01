@@ -1,0 +1,19 @@
+/* src/UserTable.css */
+table {
+  border-collapse: collapse;
+  width: 60%;
+  margin: 0 auto;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+thead {
+  background-color: #f2f2f2;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
